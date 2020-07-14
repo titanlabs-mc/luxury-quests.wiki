@@ -4,7 +4,6 @@
 * [**Changelog**](https://github.com/titanlabs-mc/luxury-quests/wiki/Changelog)
 * [**Quests**](https://github.com/titanlabs-mc/luxury-quests/wiki/Quests)
 * [**Commands**](https://github.com/titanlabs-mc/luxury-quests/wiki/Commands)
-* [**Permissions**]()
 * [**PlaceholderAPI Placeholders**](https://github.com/titanlabs-mc/luxury-quests/wiki/PlaceholderAPI-Placeholders)
 * [**Config Guide**](https://github.com/titanlabs-mc/luxury-quests/wiki/Config-Guide)
 * [**MySQL**](https://github.com/titanlabs-mc/luxury-quests/wiki/MySQL)
